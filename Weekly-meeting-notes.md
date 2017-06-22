@@ -5,6 +5,52 @@
 - Backchannel chat: [irc://irc.mozilla.org/mdn](irc://irc.mozilla.org/mdn)
 # Notes
 
+## 22 June 2017
+
+
+### Applause for... 
+- @snoack for contributing so many WebExtension compat data PRs! :tada: 
+- 2 new first time contributors
+
+### Done this week
+- Merged 20 PRs updating WebExtension compat data
+- Merged 2 PRs updating API compat data
+- Merged 1 PR updating CSS compat data
+- Merged 3 PRs updating JS compat data
+- Renamed "obsolete" to "deprecated"
+- Published third alpha to npm
+
+### Migration status this week
+- Pages using compat data from package: ~823 (same)
+- Pages using static compat table: ~5086 (up 23)
+
+### Feedback/discussion needed
+- [Ordering of features](https://github.com/mdn/browser-compat-data/issues/264)
+  - Seems like sorting by alphabet is the easiest and less controversial rule
+  - We need _a_ rule.
+- [Deprecated vs. obsolete](https://github.com/mdn/browser-compat-data/issues/265)
+  - We’re decided. Ship it!
+  - Florian to open discourse thread to discuss potential MDN policy change (formerly have the BCD policy on MDN, too).
+- Should we migrate strictly what’s in the wiki or at best guess?
+  - Florian thinks that our mobile data in the wiki is outdated as no one clicks on the hidden tab.
+  - Fact-checking slows us down.
+  - If in doubt using `null` is always good.
+  - We'll see how it goes in the next few weeks.
+
+### Review needed
+- 0 PRs right now :)
+- More JS compat data incoming
+- Likely more webextension PRs incoming
+
+### Next steps:
+- Florian continues to work on migrating more JS compat data
+- Presenting project status / session about BCD at SF work week
+- We need to update the [MDN contributor guide for compat data](https://bugzilla.mozilla.org/show_bug.cgi?id=1372940)
+  - New pages shouldn't use the static wiki tables anymore
+### Tools integration
+- Firefox Devtools discourse thread on a "[Compatibility tool](https://discourse.mozilla-community.org/t/browser-compatibility-tool/16229)".
+
+
 ## 15 June 2017
 
 ### Applause for... 
