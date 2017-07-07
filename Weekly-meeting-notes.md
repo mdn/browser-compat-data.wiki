@@ -5,8 +5,40 @@
 - Backchannel chat: [irc://irc.mozilla.org/mdn](irc://irc.mozilla.org/mdn)
 # Notes
 
-## 22 June 2017
+## 6 July 2017
 
+### Applause for... 
+- new first time contributor @florbraz.
+
+### Done this week
+- Merged 5 PRs updating WebExtension compat data
+- Merged 1 PR updating JS compat data
+- Florian (@Elchi3) hold a session at the Mozilla SF all hands about BCD’s current status https://docs.google.com/presentation/d/10H3sgWpvG1WnGBePnCGVzMKG6uPDCGkgXd-vQI0rPng/edit#slide=id.p 
+- @JeremiePat updated the `npm test` command to take an optional file/path argument to allow testing a subset of the data only.
+
+### Migration status this week
+- Pages using compat data from package: **~1017 (up 194)**
+- Pages using static compat table: **~4896 (down 190)**
+
+### Feedback/discussion needed
+- Will (@wbamberg) to re-open order issue to actually implement ordering/validation.
+
+### Review needed
+- Florian to review HTML PR
+
+### Next steps
+- Florian continues to work on migrating JS compat data
+- In process of hiring a contractor to help migrating data
+- Still need to update the [MDN contributor guide for compat data](https://bugzilla.mozilla.org/show_bug.cgi?id=1372940)
+
+### Q3 plan
+The new quarter for MDN staffs started. Here is what we're trying to do this quarter:
+- Finish data migration. JS, CSS, APIs are priority
+- Stretch: Work on additional data validation, like valid browser versions, alphabetic sorting.
+- Stretch: Compat table redesign
+
+
+## 22 June 2017
 
 ### Applause for... 
 - @snoack for contributing so many WebExtension compat data PRs! :tada: 
