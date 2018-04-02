@@ -5,6 +5,8 @@
 - Backchannel chat: [irc://irc.mozilla.org/mdn](irc://irc.mozilla.org/mdn)
 # Notes
 
+**Notes have moved to [MDN BCD Meeting Notes](https://docs.google.com/document/d/1yScKs5dXWcx4zmA1sUdzfY5rnJcsSNPOGGRXot6wIvw/edit) (Google Docs)**
+
 ## 6 July 2017
 
 ### Applause for... 
