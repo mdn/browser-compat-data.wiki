@@ -2,6 +2,11 @@
 * https://trac.webkit.org/browser/webkit/tags/
 
 ---
+* https://lab.syncer.jp/Web/API_Interface/Reference/IDL/ (in Japanese)
+
+---
+**Mapping of Safari Tech Previews to actual Safari releases**
+
 From https://github.com/mdn/browser-compat-data/issues/2991
 
 | TP versions | Safari version |
@@ -14,7 +19,3 @@ From https://github.com/mdn/browser-compat-data/issues/2991
 | TP 59-76 | Safari 12.1 |
 | TP 77-89 |Safari 13 |
 | TP 90-?? | Safari 13.1 |
-
-
----
-* https://lab.syncer.jp/Web/API_Interface/Reference/IDL/ (in Japanese)
