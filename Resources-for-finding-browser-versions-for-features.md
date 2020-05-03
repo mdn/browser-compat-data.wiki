@@ -19,3 +19,6 @@ From https://github.com/mdn/browser-compat-data/issues/2991
 | TP 59-76 | Safari 12.1 |
 | TP 77-89 |Safari 13 |
 | TP 90-?? | Safari 13.1 |
+
+---
+https://trac.webkit.org/wiki/PrefixedAPIs
