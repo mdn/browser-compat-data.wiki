@@ -7,7 +7,8 @@
 * https://trac.webkit.org/browser/webkit/branches/
 * https://trac.webkit.org/log/webkit/trunk/Source/WebCore/features.json
 * https://trac.webkit.org/log/webkit/trunk/Source/JavaScriptCore/features.json
-* https://trac.webkit.org/log/webkit/trunk/Source/WebKit/Shared/WebPreferences.yaml (flags for experimental features)
+* https://trac.webkit.org/log/webkit/trunk/Source/WebKit/Shared/WebPreferences.yaml<br>
+  (flags for experimental features)
 
 ### Mapping of Safari Tech Previews to actual Safari releases
 
