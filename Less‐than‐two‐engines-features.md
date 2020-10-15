@@ -1,3 +1,5 @@
+BCD lists the following features as being implemented in less than two browser engines.
+
 1. AbsoluteOrientationSensor: https://developer.mozilla.org/en-US/docs/Web/API/AbsoluteOrientationSensor/AbsoluteOrientationSensor
 1. AbsoluteOrientationSensor: https://developer.mozilla.org/en-US/docs/Web/API/AbsoluteOrientationSensor
 1. collapsed: https://developer.mozilla.org/en-US/docs/Web/API/AbstractRange/collapsed
